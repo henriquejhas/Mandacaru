@@ -1,0 +1,23 @@
+{
+  "name": "mandacaru",
+  "version": "1.0.0",
+  "description": "Transpilaor de Mandacaru para JavaScript",
+  "main": "index.js",
+  "bin": {
+    "mandacaru": "./index.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build-grammar": "nearleyc src/gramatica.ne -o src/gramatica.js",
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "moo": "^0.5.2",
+    "nearley": "^2.20.1",
+    "readline-sync": "^1.4.10"
+  }
+}
