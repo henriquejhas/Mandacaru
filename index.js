@@ -30,7 +30,7 @@ const entradaAbsoluta = path.resolve(process.cwd(), inputPath);
 if (!outputPath) {
     const ext = path.extname(entradaAbsoluta);
     const nomeBase = path.basename(entradaAbsoluta, ext);
-    outputPath = `${nomeBase}_limpo${ext}`;
+    outputPath = `${nomeBase}${ext}`;
 } else {
     // Se informou saída mas não é .js, nós forçamos ou avisamos
     if (path.extname(outputPath) !== '.js') {

@@ -1,23 +1,39 @@
 {
-  "name": "mandacaru",
+  "name": "mandacaru-js",
   "version": "1.0.0",
-  "description": "Transpilaor de Mandacaru para JavaScript",
+  "description": "Transpilador de Mandacaru (.mdcr) para JavaScript",
   "main": "index.js",
   "bin": {
-    "mandacaru": "./index.js"
+    "mandacaru": "index.js"
+  },
+  "publishConfig": {
+    "access": "public"
   },
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
     "build-grammar": "nearleyc src/gramatica.ne -o src/gramatica.js",
-    "start": "node index.js"
+    "prepublishOnly": "npm run build-grammar"
   },
-  "keywords": [],
-  "author": "",
-  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/henriquejhas/Mandacaru.git"
+  },
+  "keywords": [
+    "transpiler",
+    "compiler",
+    "portuguese",
+    "programming-language",
+    "mandacaru"
+  ],
+  "author": "Jefferson Henrique Alves da Silva",
+  "license": "ISC",
   "type": "commonjs",
   "dependencies": {
     "moo": "^0.5.2",
     "nearley": "^2.20.1",
     "readline-sync": "^1.4.10"
-  }
+  },
+  "bugs": {
+    "url": "https://github.com/henriquejhas/Mandacaru/issues"
+  },
+  "homepage": "https://github.com/henriquejhas/Mandacaru#readme"
 }

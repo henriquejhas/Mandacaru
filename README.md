@@ -11,14 +11,14 @@ O **Mandacaru** é uma linguagem de programação com sintaxe amigável em portu
 + **Leve e Rápido:** Baseado no motor de parsing Nearley e léxico Moo.
 
 # 📦 Instalação
-Podes instalar o Mandacaru globalmente via NPM:
+O Mandacaru pode ser instalado globalmente via NPM:
 ```sh
-npm install -g mandacaru
+npm install -g mandacaru-js
 ```
 
 # 🛠️ Como Usar
 **1. Criar um arquivo**
-Crie arquivo com a extensão .mdcr (ex: teste.mdcr):
+Crie um arquivo com a extensão .mdcr (ex: teste.mdcr):
 ```sh
 variável nome = "";
 exibir("Qual o seu nome?");
